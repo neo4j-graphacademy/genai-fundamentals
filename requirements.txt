@@ -11,7 +11,6 @@ neo4j            ==6.3.1
 neo4j-graphrag   ==1.19.0
 numpy            ==2.5.3
 openai           ==3.14.1
-pip              ==26.2.1
 pydantic         ==2.13.5
 pydantic_core    ==2.46.5
 pypdf            ==6.19.0
